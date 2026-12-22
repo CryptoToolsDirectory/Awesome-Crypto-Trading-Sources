@@ -91,6 +91,7 @@ Open after the plan is written. A headline is context, not an entry. Primary lin
 | [Messari](https://messari.io/)                   | Asset profiles and diligence. Best material is paid | [CTD](https://cryptotoolsdirectory.com/tools/messari)          |
 | [Bitcoin Magazine](https://bitcoinmagazine.com/) | Bitcoin-only culture, mining, policy                | [CTD](https://cryptotoolsdirectory.com/tools/bitcoin-magazine) |
 | [Decrypt](https://decrypt.co/)                   | Clearer explainers for newer readers                | [CTD](https://cryptotoolsdirectory.com/tools/decrypt)          |
+| [Moon Catcher Wire](https://www.mooncatcherwire.com/) | Crypto headlines from many publishers ranked by market impact |  |
 
 ## Best crypto trading podcasts
 
