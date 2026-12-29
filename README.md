@@ -75,6 +75,7 @@ Eight titles. Read in this order if you are new. Protocol first, then psychology
 | [Technical Analysis of the Financial Markets](https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/) | John J. Murphy          | The chart textbook: trends, S/R, volume, classic tools               | You want a 20-page cheat sheet     |
 | [Japanese Candlestick Charting Techniques](https://www.penguinrandomhouse.com/books/350650/japanese-candlestick-charting-techniques-by-steve-nison/)         | Steve Nison             | Candles as they were written, not TikTok labels                      | You already read Murphy and Cred   |
 | [Broken Money](https://www.lynalden.com/broken-money/)                                                                                                       | Lyn Alden               | Fiat plumbing, liquidity, and why BTC sits next to macro             | You only day-trade 5-minute charts |
+| [The Crypto Options and Derivatives Handbook](https://www.amazon.com/dp/B0HV9LHBTR) | Alex Price | How 18 crypto option strategies work, with payoff charts and sizing rules | You don't trade options |
 
 Optional later: _Trading for a Living_ (Elder) for a full desk process, _Best Loser Wins_ (Hougaard) if you already trade and still tilt, _The Infinite Machine_ (Russo) for Ethereum history.
 
